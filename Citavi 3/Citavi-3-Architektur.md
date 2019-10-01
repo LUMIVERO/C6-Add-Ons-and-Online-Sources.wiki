@@ -129,4 +129,6 @@ second.References.Add(reference);
 ## Die Add-On-Schnittstellen
 Es gibt in Citavi zwei Arten von Add-On-Schnittstellen: 
 1. Schnittstellen ohne User-Interaktion 
-2. Schnittstellen mit User-Interaktion (Menüeinträge) 
+2. Schnittstellen mit User-Interaktion (Menüeinträge)
+
+[Weiter zu Tutorial (Teil 1)](Citavi-3-Tutorial-(Teil-1))

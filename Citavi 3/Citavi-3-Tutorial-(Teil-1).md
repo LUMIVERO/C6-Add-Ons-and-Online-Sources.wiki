@@ -142,3 +142,5 @@ Der Citavi Programm-Ordner liegt normalerweise unterhalb des Ordners **Program F
 1. Falls Visual Studio dies nicht schon automatisch gemacht hat: Benennen Sie im Code die Klasse **Class1** zu **ShortTitleFilterDemo** um.
 
 [[https://github.com/Citavi/C6-Add-Ons-and-Online-Sources/wiki/Citavi 3/resources/part-1-24.png]]
+
+[Weiter zu Teil 2](Citavi-3-Tutorial-(Teil-2))
