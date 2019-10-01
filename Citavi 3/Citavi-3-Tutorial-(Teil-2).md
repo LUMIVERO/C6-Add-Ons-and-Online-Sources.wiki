@@ -255,3 +255,5 @@ protected override void OnBeforePerformingCommand(SwissAcademic.Controls.BeforeP
 3. Prüfen Sie, ob der Befehl **Apply related references as selection** im Menü **Personen** vorhanden ist und ob er korrekt funktioniert.
 
 [[https://github.com/Citavi/C6-Add-Ons-and-Online-Sources/wiki/Citavi 3/resources/part-2-28.png]]
+
+[zurück zum Inhaltsverzeichnis](Home)
