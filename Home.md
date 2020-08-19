@@ -3,6 +3,6 @@
 
 ## Inhaltsverzeichnis
 
-1. [Citavi 3 Architektur](Citavi-3-Architektur)
-2. [Citavi 3 Add-on Entwicklung Schritt für Schritt Anleitung (Teil 1)](Citavi-3-Tutorial-(Teil-1))
-3. [Citavi 3 Add-on Entwicklung Schritt für Schritt Anleitung (Teil 2)](Citavi-3-Tutorial-(Teil-2))
+1. [Citavi Architektur](Citavi-Architektur)
+2. [Citavi Add-on Entwicklung Schritt für Schritt Anleitung (Teil 1)](Citavi-Tutorial-(Teil-1))
+3. [Citavi Add-on Entwicklung Schritt für Schritt Anleitung (Teil 2)](Citavi-Tutorial-(Teil-2))
