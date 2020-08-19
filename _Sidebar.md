@@ -1,7 +1,7 @@
 [Wiki](Home)
 
-[Architektur](Citavi-3-Architektur)
+[Architektur](Citavi-Architektur)
 
-[Teil 1](Citavi-3-Tutorial-(Teil-1))
+[Teil 1](Citavi-Tutorial-(Teil-1))
 
-[Teil 2](Citavi-3-Tutorial-(Teil-2))
+[Teil 2](Citavi-Tutorial-(Teil-2))
