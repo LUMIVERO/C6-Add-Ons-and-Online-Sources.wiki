@@ -169,4 +169,4 @@ Der Citavi Programm-Ordner liegt normalerweise unterhalb des Ordners **Program F
 
 [[https://github.com/Citavi/C6-Add-Ons-and-Online-Sources/wiki/Citavi/resources/part-1-24.png]]
 
-[Weiter zu Teil 2](<Citavi-3-Tutorial-(Teil-2)>)
+[Weiter zu Teil 2](<Citavi-Tutorial-(Teil-2)>)
